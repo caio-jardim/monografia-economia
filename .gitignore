@@ -1,0 +1,11 @@
+# Ambiente Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Dados brutos do pacote de replicação (terceiros, ~1,5 GB) — baixar do openICPSR
+replication-package/data/

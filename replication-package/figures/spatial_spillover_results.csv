@@ -1,0 +1,16 @@
+Outcome,Ring,β,SE,p-value,Sig
+share_laurea,0-10km,-0.0719,0.0106,0.0,***
+share_laurea,10-20km,-0.056,0.0146,0.0001,***
+share_laurea,20-30km,-0.0661,0.0162,0.0,***
+share_laurea,30-50km,-0.0365,0.0141,0.0099,***
+share_laurea,50-100km,-0.0546,0.0129,0.0,***
+education_index,0-10km,-0.2494,0.0406,0.0,***
+education_index,10-20km,-0.2332,0.0444,0.0,***
+education_index,20-30km,-0.2531,0.0448,0.0,***
+education_index,30-50km,-0.1302,0.0443,0.0033,***
+education_index,50-100km,-0.1678,0.0502,0.0008,***
+turnover_rate,0-10km,-0.0147,0.0085,0.0832,*
+turnover_rate,10-20km,-0.0123,0.0059,0.036,**
+turnover_rate,20-30km,-0.0197,0.0052,0.0001,***
+turnover_rate,30-50km,-0.0059,0.0058,0.3098,
+turnover_rate,50-100km,-0.0072,0.0064,0.2598,
